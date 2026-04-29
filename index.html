@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Busca CEP Itabira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Buscador de CEP - Itabira</h2>
+        <p>Digite o nome da rua para encontrar o CEP:</p>
+        
+        <div class="search-box">
+            <input type="text" id="rua" placeholder="Ex: Avenida Daniel Jardim de Grisolia">
+            <button onclick="buscarCEP()" class="buscar">Buscar</button>
+            <button onclick="limparCampos()" class="limpar">Limpar</button>
+        </div>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

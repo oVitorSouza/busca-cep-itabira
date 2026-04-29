@@ -1,0 +1,127 @@
+/* Configuração Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #eef2f3;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding-top: 50px;
+}
+
+/* Container Principal */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Caixa de Busca e Botões */
+.search-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 2;
+    min-width: 200px;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #3498db;
+}
+
+/* Estilo Base dos Botões */
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: transform 0.1s, background 0.3s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.buscar {
+    background-color: #27ae60;
+    color: white;
+}
+
+.buscar:hover {
+    background-color: #219150;
+}
+
+.limpar {
+    background-color: #fa4848;
+    color: white;
+}
+
+.limpar:hover {
+    background-color: #ff0000;
+}
+
+/* Área de Resultados */
+#resultado {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.item-resultado {
+    background: #f8f9fa;
+    border-left: 4px solid #27ae60;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.item-resultado p {
+    margin: 5px 0;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.erro {
+    color: #e74c3c;
+    background: #fdf2f2;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
